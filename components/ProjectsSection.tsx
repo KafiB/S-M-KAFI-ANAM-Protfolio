@@ -22,6 +22,14 @@ const projects = [
     category: "Web",
   },
   {
+    title: "Codexa",
+    description: "A dual-pane collaborative environment featuring real-time video conferencing integrated with a side-by-side IDE for live code editing and participation management.",
+    image: "codexa.png",
+    tags: ["React", "WebRTC", "Socket.io", "Real-time"],
+    github: "#",
+    category: "Web",
+  },
+  {
     title: "Bangla Speech Analysis",
     description: "Fine-tuned Whisper Small on BanSpeech dataset for Bangla ASR with sentimental analysis for call centers.",
     image: "/project/Bangla_speech_to_Banlish_text_for_sentimental_analysis.png",
