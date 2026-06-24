@@ -24,7 +24,7 @@ const projects = [
   {
     title: "Codexa",
     description: "A dual-pane collaborative environment featuring real-time video conferencing integrated with a side-by-side IDE for live code editing and participation management.",
-    image: "codexa.png",
+    image: "/project/codexa.png",
     tags: ["React", "WebRTC", "Socket.io", "Real-time"],
     github: "#",
     category: "Web",
