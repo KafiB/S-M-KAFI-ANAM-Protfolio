@@ -400,7 +400,7 @@ export default function AboutSection() {
               </p>
 
               <a
-                href="https://drive.google.com/file/d/1l8IjYxF-3MlgywFpsG4VGVSaHzax6EZW/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1pQofmXw5VVz-4pqIJoYIg_AUlmkm-XL_/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="about-cv-btn"

@@ -270,7 +270,7 @@ export default function HeroSection() {
                 onMouseLeave={(e) => (e.currentTarget.style.backgroundColor="#FD6F00")}>
                 Hire Me
               </button>
-              <a href="https://drive.google.com/file/d/1l8IjYxF-3MlgywFpsG4VGVSaHzax6EZW/view?usp=drive_link"
+              <a href="https://drive.google.com/file/d/1pQofmXw5VVz-4pqIJoYIg_AUlmkm-XL_/view?usp=drive_link"
                 target="_blank" rel="noopener noreferrer"
                 style={{ backgroundColor:"transparent",color:"#ffffff",fontWeight:700,fontSize:"14px",padding:"11px 30px",borderRadius:"4px",border:"1px solid rgba(255,255,255,0.35)",textDecoration:"none",flexShrink:0,transition:"border-color 0.2s, color 0.2s" }}
                 onMouseEnter={(e) => { e.currentTarget.style.borderColor="#FD6F00"; e.currentTarget.style.color="#FD6F00"; }}
